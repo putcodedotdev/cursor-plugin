@@ -1,0 +1,14 @@
+{
+  "name": "putcode",
+  "version": "1.0.0",
+  "description": "Your code snippet library. Save the HTML, CSS and JS you build in Cursor, each with a live preview, then find, fork and reuse it later, on your own or with your team.",
+  "author": {
+    "name": "Putcode",
+    "email": "support@putcode.dev"
+  },
+  "homepage": "https://putcode.dev",
+  "repository": "https://github.com/putcodedotdev/cursor-plugin",
+  "license": "MIT",
+  "keywords": ["putcode", "snippets", "code-snippets", "css", "html", "javascript", "ui-components", "snippet-library", "mcp"],
+  "logo": "assets/logo.svg"
+}
