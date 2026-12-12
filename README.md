@@ -10,6 +10,8 @@ Ask the agent:
 
 > Show me the snippets in my Putcode library
 
+> Save the navbar component from this project to Putcode
+
 Snippets are private drafts until you publish them, as unlisted (link only) or public. You can group them into collections, add usage notes, and share a library with your team.
 
 ## Setup
